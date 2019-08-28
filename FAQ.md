@@ -44,6 +44,7 @@ registerMicroApps(
 )
 ```
 `react app` and `react15 app` will show in viewport at the same time while activeRule returns truty.
+Notice that no more than one application that relies on router can be displayed on the page at the same time, as the browser has only one url location, if there is more than one routing apps, it will definitely result in one with 404.
 
 ### Does qiankun compatible with ie?
 Not compatible now, will be supported if enough user appeal for.

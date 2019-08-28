@@ -48,9 +48,10 @@ Notice that no more than one application that relies on router can be displayed 
 
 ### How to extract the common library？
 > Don’t share a runtime, even if all teams use the same framework.  - [Micro Frontends](https://micro-frontends.org/)
-Although sharing dependencies isn't a good idea, but if you really need it, you can external the common dependencies from sub apps and then import them in master app.
-In the future qiankun will provide a smarter way to make it automatically.
 
+Although sharing dependencies isn't a good idea, but if you really need it, you can external the common dependencies from sub apps and then import them in master app.
+
+In the future qiankun will provide a smarter way to make it automatically.
 
 ### Does qiankun compatible with ie?
 Not compatible now, will be supported if enough user appeal for.

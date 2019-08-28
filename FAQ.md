@@ -31,5 +31,19 @@ if (!window.inQiankunMaster) {
 export const mount = async () => render();
 ```
 
+### Could I active two sub apps at the same time?
+How many sub apps are active are depends on you, for example:
+```js
+registerMicroApps(
+  [
+    // define the activeRule by your self
+    { name: 'react app', entry: '//localhost:7100', render, activeRule: () => window.isReactApp },
+    { name: 'react15 app', entry: '//localhost:7102', render, activeRule: () => window.isReactApp },
+    { name: 'vue app', entry: '//localhost:7101', render, activeRule: () => window.isVueApp },
+  ],
+)
+```
+`react app` and `react15 app` will show in viewport at the same time while activeRule returns truty.
+
 ### Does qiankun compatible with ie?
 Not compatible now, will be supported if enough user appeal for.

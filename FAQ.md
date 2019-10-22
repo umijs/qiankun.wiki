@@ -47,4 +47,4 @@ In the future qiankun will provide a smarter way to make it automatically.
 ### Does qiankun compatible with ie?
 Not compatible now, will be supported if enough user appeal for.
 
-If you actual have to support ie now, you could try to disable the `jsSandbox` to make your app work(but not guarantee correctly).
+If you have to support ie now actually, you could try to disable the `jsSandbox` to make your app work(but not guarantee correctly).

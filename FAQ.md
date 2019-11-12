@@ -1,4 +1,14 @@
 ### Why dynamic imported assets missing?
+Two way to solve that:
+
+#### With webpack live public path config
+qiankun will inject a live public path variable before your sub app bootstrap, what you need is to add this code at the top of your entry js
+```js
+__webpack_public_path__ = window.__INJECTED_PUBLIC_PATH_BY_QIANKUN__
+```
+For more details, check the [webpack doc](https://webpack.js.org/guides/public-path/#on-the-fly)
+
+#### With webpack static public path config
 You need to set your publicPath configuration to an absolute url, and in development with webpack it might be:
 ```js
 {

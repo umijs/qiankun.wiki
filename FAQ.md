@@ -11,15 +11,15 @@ If it still not works after the steps above, try to set the name field in `packa
 // main app
 registerMicroApps(
   [
-    { name: 'brokenApp', entry: '//localhost:7100', render, activeRule: genActiveRule('/react') },
+    { name: 'brokenSubApp', entry: '//localhost:7100', render, activeRule: genActiveRule('/react') },
   ]
 )
 ```
 
-package.json of the broken sub app
+`package.json` of the broken sub app
 ```json
 {
-  "name": "brokenApp"
+  "name": "brokenSubApp"
 }
 ```
 
